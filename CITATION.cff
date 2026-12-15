@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, cite this software record and the data source
+  listed in the repository documentation.
+title: "Subways and Air Quality: Evidence from a Quasi-Natural Experiment in Taipei"
+type: software
+authors:
+  - family-names: Cai
+    given-names: Shangle
+    alias: shanglecai
+version: 1.0.0
+date-released: 2026-12-14
+license: BSD-3-Clause
+

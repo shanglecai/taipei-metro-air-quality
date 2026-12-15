@@ -1,0 +1,24 @@
+# R and editor state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+!taipei-metro-air-quality.Rproj
+*.swp
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Full source data and downloads
+data/raw/
+*.dta
+*.zip
+
+# Temporary and local outputs
+tmp/
+*.log
+*.html
+

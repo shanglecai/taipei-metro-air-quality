@@ -1,0 +1,4 @@
+pollutant,pollutant_label,threshold_definition,threshold
+CO,Carbon monoxide (CO),Pre-opening hourly 90th percentile,1.3632000000000004
+NOx,Nitrogen oxides (NOx),Pre-opening hourly 90th percentile,0.060823577777777776
+O3,Ground-level ozone (O3),Pre-opening hourly 90th percentile,0.040150000000000005
